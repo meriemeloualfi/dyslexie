@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+    input, textarea, select {
+      @apply bg-white text-dyslexia-light-text border-gray-300 dark:bg-dyslexia-dark-card dark:text-dyslexia-dark-text dark:border-gray-600 rounded-md;
+    }
+  
+    body {
+      @apply bg-dyslexia-light-bg text-dyslexia-light-text dark:bg-dyslexia-dark-bg dark:text-dyslexia-dark-text;
+    }
+  }
+  
